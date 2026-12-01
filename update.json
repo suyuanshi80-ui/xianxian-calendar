@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.21",
-  "apkUrl": "https://github.com/suyuanshi80-ui/xianxian-calendar/releases/download/v1.0.21/Sufi-1.0.21.apk",
-  "notes": "1. 更新包改用直连下载\n2. 正在下载时不再重复弹更新/重复下载\n3. 已下载时提示去通知栏安装",
-  "sha256": "93c12f65ca5ead765e5c620ff6f69db6b56e6c0b32bd82820c25d695b24e5ea4"
+  "versionCode": 23,
+  "versionName": "1.0.22",
+  "apkUrl": "https://github.com/suyuanshi80-ui/xianxian-calendar/releases/download/v1.0.22/Sufi-1.0.22.apk",
+  "notes": "1. 扩充本地助手的问法、简称和西北叫法\n2. 支持拼音和近似拼音识别\n3. 增加今天日期、下一个纪念日、经书数量等问法",
+  "sha256": "0992470bc8a01e879a5c92bd24d4a9eb0b50e7b122ae06122bb9664ad6a1ed34"
 }
